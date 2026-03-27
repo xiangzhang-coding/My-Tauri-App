@@ -50,7 +50,7 @@ jobs:
       - name: Build and Release Tauri app
         uses: tauri-apps/tauri-action@v0
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.MY_RELEASE_TOKEN }}
         with:
           tagName: ${{ github.ref_name }}
           releaseName: 'My Tauri App Version ${{ github.ref_name }}'
